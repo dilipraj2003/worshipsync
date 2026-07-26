@@ -1,0 +1,6 @@
+# Only needed if you deploy to Netlify instead of Vercel.
+# Routes the app's fetch('/api/gemini') calls to netlify/functions/gemini.js.
+[[redirects]]
+  from = "/api/gemini"
+  to = "/.netlify/functions/gemini"
+  status = 200
